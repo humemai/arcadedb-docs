@@ -1,0 +1,90 @@
+{
+ "errors": [],
+ "docs": {
+  "measurements": 32,
+  "pages": [
+   "home",
+   "java-select-api",
+   "settings-reference",
+   "vector-search-concepts"
+  ],
+  "overflow_cells": 0,
+  "overflow_max_px": 0,
+  "tables_360": 45,
+  "tables_exceeding_360": 17,
+  "tables_exceeding_no_wrapper_360": 0,
+  "tables_exceeding_no_wrapper_any": 4,
+  "chars_per_line_median_by_width": {
+   "360": 33.4,
+   "768": 62.9,
+   "1280": 63.8,
+   "1920": 76
+  },
+  "prose_paragraphs_max": 248,
+  "font_families": [
+   "Inter",
+   "JetBrains Mono",
+   "Space Grotesk",
+   "monospace",
+   "ui-monospace"
+  ],
+  "font_family_count": 5,
+  "font_size_count": 47,
+  "spacing_count": 65,
+  "focus_tested": 384,
+  "focus_visible": 384,
+  "interactive_360": 289,
+  "targets_lt24_360": 77,
+  "targets_lt24_noninline_360": 0,
+  "pre_total_360": 53,
+  "pre_clipped_any": 0,
+  "pre_beyond_viewport_any": 0,
+  "pre_scrollable_360": 0
+ },
+ "studio": {
+  "measurements": 88,
+  "pages": [
+   "api",
+   "database",
+   "index",
+   "login",
+   "query",
+   "server",
+   "settings",
+   "support"
+  ],
+  "overflow_cells": 0,
+  "overflow_max_px": 0,
+  "tables_360": 0,
+  "tables_exceeding_360": 0,
+  "tables_exceeding_no_wrapper_360": 0,
+  "tables_exceeding_no_wrapper_any": 0,
+  "chars_per_line_median_by_width": {
+   "360": null,
+   "768": null,
+   "1280": null,
+   "1920": null
+  },
+  "prose_paragraphs_max": 0,
+  "font_families": [
+   "Arial",
+   "Poppins",
+   "SFMono-Regular",
+   "Times New Roman",
+   "monospace",
+   "sans-serif"
+  ],
+  "font_family_count": 6,
+  "font_size_count": 35,
+  "spacing_count": 38,
+  "focus_tested": 812,
+  "focus_visible": 748,
+  "interactive_360": 195,
+  "targets_lt24_360": 38,
+  "targets_lt24_noninline_360": 33,
+  "pre_total_360": 0,
+  "pre_clipped_any": 0,
+  "pre_beyond_viewport_any": 0,
+  "pre_scrollable_360": 0
+ }
+}
