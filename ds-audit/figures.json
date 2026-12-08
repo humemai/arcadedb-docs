@@ -9,7 +9,6 @@
    "vector-search-concepts"
   ],
   "overflow_cells": 0,
-  "overflow_max_px": 0,
   "tables_360": 45,
   "tables_exceeding_360": 17,
   "tables_exceeding_no_wrapper_360": 0,
@@ -31,31 +30,37 @@
   "font_family_count": 5,
   "font_size_count": 47,
   "spacing_count": 65,
-  "focus_tested": 384,
-  "focus_visible": 384,
+  "tab_stops": 3274,
+  "tab_stops_visible": 3274,
+  "tab_capped_cells": 0,
+  "tab_missing_examples": [],
   "interactive_360": 289,
-  "targets_lt24_360": 77,
   "targets_lt24_noninline_360": 0,
   "pre_total_360": 53,
-  "pre_clipped_any": 0,
-  "pre_beyond_viewport_any": 0,
-  "pre_scrollable_360": 0
+  "pre_clipped_any": 0
  },
  "studio": {
-  "measurements": 56,
+  "measurements": 120,
   "pages": [
    "api",
+   "cluster",
    "database",
+   "editor-long-query",
+   "info",
    "login",
+   "profiler",
    "query",
+   "result-graph",
+   "result-json",
+   "result-table",
+   "security",
    "server",
    "settings",
    "support"
   ],
   "overflow_cells": 0,
-  "overflow_max_px": 0,
-  "tables_360": 0,
-  "tables_exceeding_360": 0,
+  "tables_360": 2,
+  "tables_exceeding_360": 1,
   "tables_exceeding_no_wrapper_360": 0,
   "tables_exceeding_no_wrapper_any": 0,
   "chars_per_line_median_by_width": {
@@ -72,16 +77,39 @@
    "sans-serif"
   ],
   "font_family_count": 4,
-  "font_size_count": 30,
-  "spacing_count": 35,
-  "focus_tested": 564,
-  "focus_visible": 500,
-  "interactive_360": 166,
-  "targets_lt24_360": 14,
-  "targets_lt24_noninline_360": 12,
+  "font_size_count": 32,
+  "spacing_count": 49,
+  "tab_stops": 1640,
+  "tab_stops_visible": 1484,
+  "tab_capped_cells": 0,
+  "tab_missing_examples": [
+   "BUTTON#btnLoadPresence.btn",
+   "BUTTON.btn",
+   "INPUT#queryTypeFilter.sidebar-filter-input",
+   "TEXTAREA"
+  ],
+  "interactive_360": 432,
+  "targets_lt24_noninline_360": 67,
   "pre_total_360": 0,
   "pre_clipped_any": 0,
-  "pre_beyond_viewport_any": 0,
-  "pre_scrollable_360": 0
+  "codemirror_blocks": 40,
+  "codemirror_clipped": 0,
+  "json_blocks": 4,
+  "json_clipped": 0,
+  "result_grid_width_px": 4953,
+  "result_grid_wrapper_widths": {
+   "360": 11,
+   "768": 419,
+   "1280": 931,
+   "1920": 1571
+  },
+  "result_pane_widths": {
+   "360": 11,
+   "768": 419,
+   "1280": 931,
+   "1920": 1571
+  },
+  "result_grid_in_scroll_wrapper": true,
+  "text_blocks_gt250_pane": 0
  }
 }
